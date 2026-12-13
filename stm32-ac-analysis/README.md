@@ -76,6 +76,11 @@ With 1024 samples, the final report lists **976.5625, 1953.125, 4980.46875 and 9
 
 The documented serial configuration is **9600 baud, 8 data bits, no parity and 1 stop bit (8N1)**. The application uses `HAL_UART_Transmit` to send results.
 
+## Learning outcomes
+
+- Studied STM32 communication interfaces, including **SPI and I²C**, as part of exploring the microcontroller's peripherals.
+- Applied **UART/USART** communication to transmit analysis results to a serial terminal using `HAL_UART_Transmit`.
+
 ## Reported results
 
 These are historical values transcribed from the final report, **not measurements reproduced for this repository**.
