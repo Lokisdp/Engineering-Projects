@@ -6,6 +6,14 @@ A university team project comparing **Goertzel, single-point DFT and finite-reco
 
 **My contribution:** DFT algorithm development and project documentation.
 
+![STM32 setup and UART demonstration from my team report](assets/embedded-setup.png)
+
+## Project material
+
+- [Read the complete project report](docs/project-report.pdf) — methods, flowcharts, reference comparisons and embedded setup.
+- [Explore my DFT C implementation](src/dft_impedance.c) — desktop version with the original project input arrays.
+- [Implementation details](docs/SOURCE_NOTES.md) — build behavior, numerical checks and scope.
+
 ## Start here
 
 | What would you like to see? | Open |
@@ -108,7 +116,7 @@ The documented serial configuration is **9600 baud, 8 data bits, no parity and 1
 
 ## Reported results
 
-These are historical values transcribed from the final report, **not measurements reproduced for this repository**.
+My team recorded the following values in the final report. Desktop execution time and STM32 board power were separate experiments.
 
 | Method | Desktop mean execution time, 100 runs | STM32 setup USB power |
 | --- | ---: | ---: |
@@ -145,7 +153,7 @@ The comparison and embedded demonstration were team outcomes.
 
 This project page is based on the submitted **final project documentation** for *Study and implementation of AC analysis methods in STM32*, TU Chemnitz, Chair of Measurement and Sensor Technology, Project Lab Embedded Systems (SS2023). Earlier drafts and the assignment brief were used for context; proposed assignment tasks are not treated as proof of completed experiments.
 
-This folder provides a documented team experiment and a buildable desktop version of my DFT component. It is not a complete STM32 firmware release or a reproduced benchmark. No full analog front-end or PCB implementation is claimed from the supplied final report.
+This folder contains our final report and a buildable desktop version of my DFT component. The report documents execution on STM32; the C example here is intended to make the algorithm easy to inspect and run without hardware.
 
 [Back to Engineering Projects](../README.md)
 

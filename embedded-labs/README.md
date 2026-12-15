@@ -1,13 +1,17 @@
-# Embedded Systems Lab Studies
+# Embedded Systems Laboratory
 
-Selected learning summaries from my TU Chemnitz laboratory work. These are educational exercises, kept separate from independent projects and employer work.
+My TU Chemnitz laboratory work spans digital design, processor architecture and analog measurement. These exercises helped me move from equations and specifications to models, experiments and documented observations.
 
-| Study area | Topics | Read |
-| --- | --- | --- |
-| Digital systems | Specifications, SystemC, VHDL and high-level synthesis | [Learning notes](digital-systems/README.md) |
-| Embedded architecture | Processor execution, registers and cycle counts | [Learning notes](embedded-architecture/README.md) |
-| Sensors and measurement | Oscilloscope preparation and operational amplifiers | [Learning notes](sensor-measurement/README.md) |
+## Explore by topic
 
-These pages summarize reports that name me individually or as a group member. Group work is credited on each page. Instructor sheets, reference books, reports credited only to other students and code with unresolved authorship are not redistributed. The notes are a learning record, not a claim of a standalone buildable implementation.
+| Topic | What I did / studied | Technologies | Material |
+| --- | --- | --- | --- |
+| [Digital systems](digital-systems/README.md) | Specification review, FSM modelling, dataflow and synthesis exploration | SpecScribe, ModelSim, SystemC, VHDL, CatapultC | Four reports, simulation waveform, optimization chart |
+| [Processor architecture](embedded-architecture/README.md) | Trace register values, investigate stalls and compare optimizations | Assembly simulation, pipelining, scoreboarding, Tomasulo | Final report, cycle-count chart |
+| [Sensor measurement](sensor-measurement/README.md) | Op-amp circuits, filter design, noise and oscilloscope preparation | Oscilloscope, signal generator, analog electronics; LabVIEW learning | Three reports, handwritten circuit analysis |
 
-[Back to projects](../README.md)
+![Recorded hardware-synthesis comparison](digital-systems/assets/hls-cycles.png)
+
+These are my individual and group lab submissions. Each topic page explains the contribution and links directly to the reports. Student numbers are removed from the public copies; original group credits remain.
+
+[Back to engineering projects](../README.md)

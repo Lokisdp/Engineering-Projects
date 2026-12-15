@@ -1,24 +1,25 @@
-# Source selection and changes
+# DFT Implementation and Run Notes
 
-## Included
+I developed the DFT component in our three-person AC-analysis project. The final report credits me with DFT development and documentation; Manideep Kalava developed Goertzel and the MATLAB signal generator, and Venkata Naga Kiran Karra developed DTFT.
 
-`src/dft_impedance.c` is curated from `LAB/PLES/DFTFilter.c`. The final group report credits Lokesh Reddy Sodanapalli with DFT development and documentation. The sample arrays are shared test data from that team project, not new measurements.
+## What the program does
 
-## Changes for publication
+1. Read the fixed voltage and current sample arrays embedded in the C file.
+2. Select the nearest DFT bin for each requested frequency.
+3. Accumulate real and imaginary components for voltage and current.
+4. Calculate impedance magnitude from their magnitude ratio and phase from their phase difference.
+5. Print the result for each requested frequency.
 
-- Normalized line endings and used an explicit `main(void)` signature.
-- Marked the transform input as read-only.
-- Added a sample-count check and a guard against an unusable current magnitude before division.
-- Added a Makefile and kept generated executables outside source control.
+The frequency is mapped using `k = round(f * N / fs)`. Requested and bin-aligned frequencies therefore need to be distinguished when comparing results.
 
-The DFT mathematics and supplied sample values are retained. The demo rounds requested frequencies to DFT bins; it does not evaluate arbitrary off-bin frequencies exactly. The embedded arrays are fixed-size, so the count check does not detect missing initializers in future edits.
+## Source and current checks
 
-## Excluded
+The desktop example is based on my original `DFTFilter.c`. The mathematical calculation and sample values are retained. The source now uses a read-only input pointer, explicit `main(void)`, a sample-count comparison and a guard against division by an unusable current component. The fixed-size arrays mean the count check does not detect missing initializers.
 
-Goertzel and DTFT implementations and the MATLAB generator are assigned to teammates by the report. They are described in the team comparison but not uploaded as my code. Duplicate experimental files, executables, personal documents and instructor material are excluded.
+The file compiles and runs with a host C compiler. A bin-aligned sinusoidal test with a 100-ohm voltage/current ratio also confirms the DFT calculation returns 100 ohms and zero relative phase within numerical tolerance. This is separate from the archived example arrays, which have not been established as the exact reference-RC dataset used in the report.
 
-The published C file is a desktop demonstration of the DFT component. It is not a complete STM32CubeIDE firmware package. The report documents the STM32 deployment separately.
+## Reading the results
 
-## Verification
+Use the output to inspect the implementation. Do not equate its current desktop execution with STM32 timing, or board USB power with algorithm energy. The original report is the record of our team experiment; its conflicting aggregate accuracy values are discussed on the project page.
 
-The published demonstration is compiled and executed with a host C compiler. An additional known-input check uses bin-aligned sinusoidal voltage and current with a 100-ohm ratio and confirms 100 ohms with zero phase to within numerical tolerance. The archived example arrays are not established as the exact reference-RC dataset used in the report. This verifies buildability and output generation, not reproduction of the original accuracy or performance tables. Hardware, MATLAB and Simulink have not been executed for this update.
+[Project overview](../README.md) · [Complete project report](project-report.pdf)

@@ -1,32 +1,35 @@
-# Engineering Projects
+# Engineering Projects & Lab Work
 
-![Engineering project collection](assets/overview.svg)
+### Lokesh Reddy Sodanapalli
+Embedded systems · Test automation · Simulation · Signal analysis
 
-I am **Lokesh Reddy Sodanapalli**, an embedded systems and test-automation engineer. This collection brings together selected engineering projects and clearly labelled learning exercises.
+I use this space to document the systems I have built, the experiments I have worked on and the tools I have learned. My work connects hardware, software and verification: define the behavior, exercise the system, inspect the evidence and understand the result.
 
-## Start with a project
+![Selected work: STM32 report, ModelSim waveform and Simulink model](assets/project-gallery.jpg)
 
-| Project | What it demonstrates | Explore |
-| --- | --- | --- |
-| **STM32 AC analysis** | Embedded signal processing, DFT development and impedance estimation | [Overview, C source and run instructions](stm32-ac-analysis/README.md) |
-| **ESP32 ECU wake-up fixture** | Physical stimulus generation and hardware/software test integration | [Project overview](esp32-imu-wakeup/README.md) |
-| **Home energy management** | MATLAB / Simulink system modelling | [Project summary](home-energy-management/README.md) |
+## Featured engineering projects
 
-## Explore my studies
+| Project | My work | Tools | Open |
+| --- | --- | --- | --- |
+| **AC analysis on STM32** | DFT implementation and impedance analysis in a three-person comparison project | Embedded C, STM32CubeIDE, MATLAB, UART, Tera Term | [Project, source and report](stm32-ac-analysis/README.md) |
+| **ECU physical wake-up fixture** | ESP32-controlled stepper movement for repeatable IMU wake-up testing | ESP32, C, Python, Robot Framework | [Project overview](esp32-imu-wakeup/README.md) |
+| **Home energy management** | Bachelor project modelling household energy management | MATLAB, Simulink | [Project overview](home-energy-management/README.md) |
 
-| Collection | What you will find | Explore |
-| --- | --- | --- |
-| **MATLAB / Simulink** | Nine selected circuit, filter, conversion and logic models | [Model catalogue](matlab-simulink-studies/README.md) |
-| **Embedded systems labs** | Digital systems, processor architecture and measurement learning | [Lab catalogue](embedded-labs/README.md) |
+## Models, experiments and laboratory reports
+
+| Collection | What I worked on | Tools and technologies | Evidence |
+| --- | --- | --- | --- |
+| **Circuit modelling** | Filters, op-amp amplifiers, rectification, conversion and logic | MATLAB, Simulink, Simscape | [Nine models and visual guides](matlab-simulink-studies/README.md) |
+| **Digital-system design** | FSM design, dataflow simulation, synchronous VHDL and synthesis trade-offs | SpecScribe, ModelSim, SystemC, VHDL, CatapultC | [Four reports, waveform and results](embedded-labs/digital-systems/README.md) |
+| **Processor architecture** | Instruction execution, hazards, scheduling and loop unrolling | Assembly-level simulation, pipelining, scoreboarding, Tomasulo | [Report and cycle comparisons](embedded-labs/embedded-architecture/README.md) |
+| **Sensors and measurement** | Op-amp circuits, oscilloscope preparation, filtering and noise | Oscilloscope, signal generator, op-amps; LabVIEW coursework | [Calculations and three reports](embedded-labs/sensor-measurement/README.md) |
 
 ## Research
 
-My master's thesis analyses an inherited radar ego-motion estimator using synthetic scenarios and known motion references. My contribution is the validation framework, test design and result analysis. See the [Theses repository](https://github.com/Lokisdp/Theses).
+For my master's thesis, I developed a synthetic validation framework to assess an existing radar ego-motion estimator against known motion. My contribution covers scenario design, test execution and result analysis. [Explore my thesis](https://github.com/Lokisdp/Theses).
 
-## How this repository is organised
+## About the work
 
-Each project starts with a short README explaining the goal, my contribution, the workflow and the available evidence. Source code is under `src/`; Simulink models are grouped by subject. Existing project paths are retained so previously shared links continue to work.
+These pages distinguish my individual work from group coursework and course-based exercises. Project pages include the goal, approach, tools, results and downloadable material. Group members are credited where relevant. My industrial experience is summarized in my portfolio; employer code and internal data are not shared here.
 
-Coursework is labelled as learning, and group contributions are credited. Source availability and validation limits are stated on each project page. Employer source code, private data, instructor books and other students' submissions are not included. No blanket licence is applied to material with different origins.
-
-[Portfolio](https://lokisdp.github.io/lokesh_portfolio/) · [GitHub](https://github.com/Lokisdp)
+[My portfolio](https://lokisdp.github.io/lokesh_portfolio/) · [GitHub profile](https://github.com/Lokisdp)
