@@ -6,6 +6,31 @@ A university team project comparing **Goertzel, single-point DFT and finite-reco
 
 **My contribution:** DFT algorithm development and project documentation.
 
+## Start here
+
+| What would you like to see? | Open |
+| --- | --- |
+| Build and run my DFT component | [C source](src/dft_impedance.c) |
+| Understand source selection and cleanup | [Source notes](docs/SOURCE_NOTES.md) |
+| Understand the team experiment | Workflow and results below |
+
+### Run the desktop demonstration
+
+From this folder, with Make and a C compiler installed:
+
+```sh
+make run
+```
+
+Or compile directly:
+
+```sh
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic src/dft_impedance.c -lm -o dft_impedance
+./dft_impedance
+```
+
+The demonstration prints complex components and estimated impedance at four selected frequencies using the original team input arrays. It requires no MCU connection. This is the component I developed; teammate algorithms are not included as my source.
+
 ## Engineering objective
 
 Evaluate the trade-offs between numerical accuracy, execution time and power consumption when analysing selected frequencies on an embedded platform. Bioimpedance was the application context; the documented experiments used a **virtual parallel RC circuit**, rather than measurements on human tissue.
@@ -120,6 +145,7 @@ The comparison and embedded demonstration were team outcomes.
 
 This project page is based on the submitted **final project documentation** for *Study and implementation of AC analysis methods in STM32*, TU Chemnitz, Chair of Measurement and Sensor Technology, Project Lab Embedded Systems (SS2023). Earlier drafts and the assignment brief were used for context; proposed assignment tasks are not treated as proof of completed experiments.
 
-This folder currently provides the technical project summary. It does not yet publish a reviewed, buildable firmware release or a reproduced benchmark. No full analog front-end or PCB implementation is claimed from the supplied final report.
+This folder provides a documented team experiment and a buildable desktop version of my DFT component. It is not a complete STM32 firmware release or a reproduced benchmark. No full analog front-end or PCB implementation is claimed from the supplied final report.
 
 [Back to Engineering Projects](../README.md)
+

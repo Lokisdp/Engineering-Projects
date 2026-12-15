@@ -1,0 +1,19 @@
+# Build outputs and local environment
+build/
+Debug/
+Release/
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.elf
+*.bin
+*.hex
+*.asv
+*.slxc
+slprj/
+*.slx.r*
+.DS_Store
+Thumbs.db
+desktop.ini
+.env

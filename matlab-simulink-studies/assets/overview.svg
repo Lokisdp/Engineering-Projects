@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 1080 280">
+<rect width="1080" height="280" rx="20" fill="#132d43"/>
+<text x="38" y="58" fill="white" font-family="sans-serif" font-size="30" font-weight="bold">MATLAB / Simulink Studies</text>
+<text x="38" y="91" fill="#adcedb" font-family="sans-serif" font-size="17">Selected learning exercises | Models preserved from the original files</text>
+<rect x="38" y="130" width="318" height="108" rx="12" fill="#eaf4f5"/>
+<text x="56" y="170" fill="#007f83" font-family="sans-serif" font-size="20" font-weight="bold">Analog circuits</text>
+<text x="56" y="204" fill="#263b4c" font-family="sans-serif" font-size="15">Amplifiers and rectification</text>
+<rect x="378" y="130" width="318" height="108" rx="12" fill="#eaf4f5"/>
+<text x="396" y="170" fill="#007f83" font-family="sans-serif" font-size="20" font-weight="bold">Filters</text>
+<text x="396" y="204" fill="#263b4c" font-family="sans-serif" font-size="15">Active and passive networks</text>
+<rect x="718" y="130" width="318" height="108" rx="12" fill="#eaf4f5"/>
+<text x="736" y="170" fill="#007f83" font-family="sans-serif" font-size="20" font-weight="bold">Conversion + logic</text>
+<text x="736" y="204" fill="#263b4c" font-family="sans-serif" font-size="15">ADC and Boolean exercises</text>
+</svg>

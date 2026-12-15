@@ -1,23 +1,32 @@
 # Engineering Projects
 
-Embedded systems, signal processing and test automation projects by **Lokesh Reddy Sodanapalli**.
+![Engineering project collection](assets/overview.svg)
 
-My engineering interests centre on connecting hardware, firmware and automated validation: controlling a physical test setup, analysing signals on a microcontroller and making test behaviour repeatable.
+I am **Lokesh Reddy Sodanapalli**, an embedded systems and test-automation engineer. This collection brings together selected engineering projects and clearly labelled learning exercises.
 
-## Selected projects
+## Start with a project
 
-| Project | Engineering goal | Technologies | Documentation |
-| --- | --- | --- | --- |
-| ESP32 ECU rotation | Trigger IMU wake-up through controlled motor movement | ESP32-C5, Embedded C, Python, Robot Framework | [Explore](esp32-imu-wakeup/README.md) |
-| STM32 AC analysis | Compare impedance estimation from synthetic voltage/current signals | STM32F303, C, MATLAB, Goertzel, DFT/DTFT | [Explore](stm32-ac-analysis/README.md) |
-| Home energy management | Model a home energy management system | MATLAB, Simulink | [Explore](home-energy-management/README.md) |
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **STM32 AC analysis** | Embedded signal processing, DFT development and impedance estimation | [Overview, C source and run instructions](stm32-ac-analysis/README.md) |
+| **ESP32 ECU wake-up fixture** | Physical stimulus generation and hardware/software test integration | [Project overview](esp32-imu-wakeup/README.md) |
+| **Home energy management** | MATLAB / Simulink system modelling | [Project summary](home-energy-management/README.md) |
+
+## Explore my studies
+
+| Collection | What you will find | Explore |
+| --- | --- | --- |
+| **MATLAB / Simulink** | Nine selected circuit, filter, conversion and logic models | [Model catalogue](matlab-simulink-studies/README.md) |
+| **Embedded systems labs** | Digital systems, processor architecture and measurement learning | [Lab catalogue](embedded-labs/README.md) |
 
 ## Research
 
-My master's thesis focuses on radar-based egomotion estimation and validation. See the separate [Theses repository](https://github.com/Lokisdp/Theses).
+My master's thesis analyses an inherited radar ego-motion estimator using synthetic scenarios and known motion references. My contribution is the validation framework, test design and result analysis. See the [Theses repository](https://github.com/Lokisdp/Theses).
 
-## Repository status
+## How this repository is organised
 
-This repository contains project documentation. The [STM32 AC analysis project](stm32-ac-analysis/README.md) includes its signal-generation workflow, embedded setup, team contributions and reported performance, with measurement limitations stated explicitly. Reviewed implementation files and reproducible examples can be added as they become available. Employer code and internal data are not included.
+Each project starts with a short README explaining the goal, my contribution, the workflow and the available evidence. Source code is under `src/`; Simulink models are grouped by subject. Existing project paths are retained so previously shared links continue to work.
+
+Coursework is labelled as learning, and group contributions are credited. Source availability and validation limits are stated on each project page. Employer source code, private data, instructor books and other students' submissions are not included. No blanket licence is applied to material with different origins.
 
 [Portfolio](https://lokisdp.github.io/lokesh_portfolio/) · [GitHub](https://github.com/Lokisdp)
